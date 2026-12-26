@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Dashboard | CrossFit Park Hill{% endblock %}{% block content %}
+<section class="page-hero compact"><div class="container"><span class="eyebrow">MEMBER AREA</span><h1>WELCOME BACK,<br><em>{{ user.first_name|default:user.username|upper }}.</em></h1><p>Your signed-in dashboard foundation is ready.</p></div></section>
+<section class="container content-section"><div class="panel"><h2>YOUR DASHBOARD</h2><p>Account authentication is active. Member-specific bookings, memberships and attendance summaries will be connected as those modules are implemented.</p></div></section>
+{% endblock %}
